@@ -1,0 +1,6 @@
+{
+  "name": "ReelMind - Smart Tech Recommendation Agent",
+  "description": "AI-powered recommendation agent that decodes short-form scrolling habits to infer deep interests and recommend high-value technology learning reels while escaping keyword traps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
